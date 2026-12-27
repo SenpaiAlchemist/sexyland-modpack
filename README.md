@@ -10,7 +10,12 @@ Descarga: **[SexyLand-Eldoria.zip](https://github.com/SenpaiAlchemist/sexyland-m
 Los mods se descargan desde CurseForge; este zip solo contiene la lista, configs y extras propios del servidor.
 
 
-## Versión 1.2 (27-12-2026) – OBLIGATORIA para entrar
+## Versión 1.3 (27-12-2026) – OBLIGATORIA para entrar
+Nuevos: Apex Arcana 1.6.2 (hechizos definitivos para Iron's Spells) y Sitting+ 2.0.5 (sentarse con animaciones).
+Actualizados: God Wand 1.11.2, Kiwi, Jade Addons, JadeColonies, Ender's Delight, Create Better FPS, Mowzie's Cataclysm, Corpse x Curios, Recipe Essentials, Cupboard, CrashExploitFixer, Just Enough Breeding e ImmediatelyFast.
+Si ya tenías el pack, bórralo y vuelve a importar este .zip. No uses «Actualizar todo» en CurseForge.
+
+## Versión 1.2 (27-12-2026)
 Nuevo: The Frozen Dominion (Velkhar) 1.3.5.
 Actualizados 24 mods (rendimiento y arreglos): AllTheLeaks, Artifacts, Balm, Connectivity, CorgiLib, CreativeCore, Fast Async World Save, FTB Chunks, FTB Library, FTB Quests, Golem Overhaul, Horseman, Jade, Lithostitched, Loot Integrations, MineVegas Casino, ModernFix, MmmMmmMmmMmm (Target Dummy), Moonlight, OctoLib, Puzzles Lib, Structure Layout Optimizer, Supplementaries y Waystones.
 Si ya tenías el pack, bórralo y vuelve a importar este .zip. No uses «Actualizar todo» en CurseForge: las versiones deben coincidir con las del servidor.
