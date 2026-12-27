@@ -10,7 +10,11 @@ Descarga: **[SexyLand-Eldoria.zip](https://github.com/SenpaiAlchemist/sexyland-m
 Los mods se descargan desde CurseForge; este zip solo contiene la lista, configs y extras propios del servidor.
 
 
-## Versión 1.3 (27-12-2026) – OBLIGATORIA para entrar
+## Versión 1.4 (27-12-2026) – OBLIGATORIA para entrar
+Nuevos: Small Ships y sus complementos (medieval y vikingo), Siege Weapons, Villager Recruits 1.15.2 y Villager Workers 2.0.3.
+Si ya tenías el pack, bórralo y vuelve a importar este .zip. No uses «Actualizar todo» en CurseForge (Workers 2.1.0 no es compatible).
+
+## Versión 1.3 (27-12-2026)
 Nuevos: Apex Arcana 1.6.2 (hechizos definitivos para Iron's Spells) y Sitting+ 2.0.5 (sentarse con animaciones).
 Actualizados: God Wand 1.11.2, Kiwi, Jade Addons, JadeColonies, Ender's Delight, Create Better FPS, Mowzie's Cataclysm, Corpse x Curios, Recipe Essentials, Cupboard, CrashExploitFixer, Just Enough Breeding e ImmediatelyFast.
 Si ya tenías el pack, bórralo y vuelve a importar este .zip. No uses «Actualizar todo» en CurseForge.
