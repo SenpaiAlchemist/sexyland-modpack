@@ -10,7 +10,11 @@ Descarga: **[SexyLand-Eldoria.zip](https://github.com/SenpaiAlchemist/sexyland-m
 Los mods se descargan desde CurseForge; este zip solo contiene la lista, configs y extras propios del servidor.
 
 
-## Versión 1.4 (27-12-2026) – OBLIGATORIA para entrar
+## Versión 1.4.1 (28-12-2026)
+Arreglo: CorgiLib vuelve a la 4.0.3.4 (la 4.0.3.6 no es compatible con Oh The Biomes We've Gone 1.7.5 y cierra el juego al generar terreno) y Just Enough Breeding vuelve a la 3.0.0.
+Con la 1.4 también se puede entrar al servidor; la 1.4.1 hace falta si juegas mundos en solitario.
+
+## Versión 1.4 (27-12-2026) – mínima para entrar
 Nuevos: Small Ships y sus complementos (medieval y vikingo), Siege Weapons, Villager Recruits 1.15.2 y Villager Workers 2.0.3.
 Si ya tenías el pack, bórralo y vuelve a importar este .zip. No uses «Actualizar todo» en CurseForge (Workers 2.1.0 no es compatible).
 
